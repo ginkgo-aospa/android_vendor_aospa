@@ -6,7 +6,8 @@
 <manifest>
   <include name="../platforms/msmnile.xml" />
 
-  <project path="hardware/xiaomi" name="AOSPA/android_hardware_xiaomi" remote="aospa" revision="vauxite" />
+  <project path="bootable/deprecated-ota" name="LineageOS/android_bootable_deprecated-ota" remote="github" revision="lineage-24.0" />
+  <project path="hardware/xiaomi" name="AOSPA/android_hardware_xiaomi" remote="aospa" revision="calcite" />
   <project path="prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9" name="platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9" remote="aosp" revision="refs/tags/android-11.0.0_r48" clone-depth="1" />
   <project path="prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9" name="platform/prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9" remote="aosp" revision="refs/tags/android-11.0.0_r48" clone-depth="1" />
 </manifest>
