@@ -6,9 +6,14 @@
 <manifest>
   <include name="../platforms/msmnile.xml" />
 
+  <remove-project name="AOSPA/android_frameworks_av" />
+  <remove-project name="AOSPA/android_frameworks_base" />
+
   <project path="bootable/deprecated-ota" name="ginkgo-aospa/android_bootable_deprecated-ota" remote="github" revision="calcite" />
   <project path="device/xiaomi/ginkgo" name="ginkgo-aospa/android_device_xiaomi_ginkgo" remote="github" revision="calcite" />
   <project path="device/xiaomi/sm6125-common" name="ginkgo-aospa/android_device_xiaomi_sm6125-common" remote="github" revision="calcite" />
+  <project path="frameworks/av" name="ginkgo-aospa/android_frameworks_av" remote="github" revision="calcite" />
+  <project path="frameworks/base" name="ginkgo-aospa/android_frameworks_base" remote="github" revision="calcite" />
   <project path="hardware/qcom/display" name="ginkgo-aospa/android_hardware_qcom_display" remote="github" revision="calcite" />
   <project path="hardware/xiaomi" name="AOSPA/android_hardware_xiaomi" remote="aospa" revision="calcite" />
   <project path="kernel/xiaomi/sm6125" name="ginkgo-aospa/android_kernel_xiaomi_sm6125" remote="github" revision="calcite" />
@@ -16,5 +21,6 @@
   <project path="prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9" name="platform/prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9" remote="aosp" revision="refs/tags/android-11.0.0_r48" clone-depth="1" />
   <project path="vendor/qcom/opensource/audio-hal/primary-hal" name="ginkgo-aospa/android_hardware_qcom_audio" remote="github" revision="calcite" />
   <project path="vendor/xiaomi/ginkgo" name="ginkgo-aospa/proprietary_vendor_xiaomi_ginkgo" remote="github" revision="calcite" />
+  <project path="vendor/xiaomi/miuicamera" name="ginkgo-aospa/proprietary_vendor_xiaomi_miuicamera" remote="github" revision="calcite" />
   <project path="vendor/xiaomi/sm6125-common" name="ginkgo-aospa/proprietary_vendor_xiaomi_sm6125-common" remote="github" revision="calcite" />
 </manifest>
