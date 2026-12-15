@@ -13,12 +13,14 @@
   <remove-project name="AOSPA/android_hardware_qcom_thermal" />
   <remove-project name="AOSPA/android_packages_apps_Settings" />
   <remove-project name="AOSPA/android_system_core" />
+  <remove-project name="platform/external/bouncycastle" />
 
   <project path="bionic" name="ginkgo-aospa/android_bionic" remote="github" revision="calcite" />
   <project path="bootable/deprecated-ota" name="ginkgo-aospa/android_bootable_deprecated-ota" remote="github" revision="calcite" />
   <project path="device/qcom/common" name="ginkgo-aospa/android_device_qcom_common" remote="github" revision="calcite" />
   <project path="device/xiaomi/ginkgo" name="ginkgo-aospa/android_device_xiaomi_ginkgo" remote="github" revision="calcite" />
   <project path="device/xiaomi/sm6125-common" name="ginkgo-aospa/android_device_xiaomi_sm6125-common" remote="github" revision="calcite" />
+  <project path="external/bouncycastle" name="ginkgo-aospa/android_external_bouncycastle" remote="github" revision="calcite" />
   <project path="frameworks/av" name="ginkgo-aospa/android_frameworks_av" remote="github" revision="calcite" />
   <project path="frameworks/base" name="ginkgo-aospa/android_frameworks_base" remote="github" revision="calcite" />
   <project path="hardware/qcom/display" name="ginkgo-aospa/android_hardware_qcom_display" remote="github" revision="calcite" />
