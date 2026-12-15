@@ -1,1 +1,3 @@
-get_prop(appdomain, pih_disable_prop)
+# Allow apps to reopen their own substituted memfd/tmpfs files (custom_rom_hide)
+allow appdomain appdomain_tmpfs:file open;
+allow appdomain self:memfd_file open;
