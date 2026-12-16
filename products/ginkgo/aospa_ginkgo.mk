@@ -27,6 +27,6 @@ PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 # Bootanimation
 TARGET_BOOT_ANIMATION_RES := 1080
 
-TARGET_USE_FULL_GMS := true
+TARGET_USE_FULL_GMS := false
 
 endif
