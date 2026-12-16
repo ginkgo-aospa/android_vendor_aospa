@@ -59,7 +59,13 @@ else
 endif
 
 # Add BUILD_DATE for zip naming
-AOSPA_VERSION += $(AOSPA_BUILD)-$(BUILD_DATE)
+ifeq ($(TARGET_USE_FULL_GMS),true)
+    AOSPA_VERSION += $(AOSPA_BUILD)-full-$(BUILD_DATE)
+else ifeq ($(TARGET_USE_FULL_GMS),false)
+    AOSPA_VERSION += $(AOSPA_BUILD)-mini-$(BUILD_DATE)
+else
+    AOSPA_VERSION += $(AOSPA_BUILD)-$(BUILD_DATE)
+endif
 
 # Remove unwanted characters for zip naming
 AOSPA_VERSION := $(shell echo -n $(AOSPA_VERSION) | tr -d '[:space:]')
